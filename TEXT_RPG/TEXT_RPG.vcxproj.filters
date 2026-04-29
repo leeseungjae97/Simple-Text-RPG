@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Character.h" />
+    <ClInclude Include="Warrior.h">
+      <Filter>Job</Filter>
+    </ClInclude>
+    <ClInclude Include="Thief.h">
+      <Filter>Job</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Job</Filter>
+    </ClInclude>
+    <ClInclude Include="Magician.h">
+      <Filter>Job</Filter>
+    </ClInclude>
+    <ClInclude Include="Archer.h">
+      <Filter>Job</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster.h">
+      <Filter>Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="Slime.h">
+      <Filter>Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="Goblin.h">
+      <Filter>Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="Inventory.h" />
+    <ClInclude Include="Dragon.h">
+      <Filter>Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="main.h" />
+    <ClInclude Include="Orc.h">
+      <Filter>Monster</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Character.cpp" />
+    <ClCompile Include="Player.cpp">
+      <Filter>Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Magician.cpp">
+      <Filter>Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Warrior.cpp">
+      <Filter>Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Thief.cpp">
+      <Filter>Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Archer.cpp">
+      <Filter>Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster.cpp">
+      <Filter>Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="Inventory.cpp" />
+    <ClCompile Include="Slime.cpp">
+      <Filter>Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="Goblin.cpp">
+      <Filter>Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="Dragon.cpp">
+      <Filter>Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="Orc.cpp">
+      <Filter>Monster</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Job">
+      <UniqueIdentifier>{eab40616-d0d0-4280-8896-d0c5a5464191}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Monster">
+      <UniqueIdentifier>{14250859-755a-4416-9098-18198e9bb995}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
